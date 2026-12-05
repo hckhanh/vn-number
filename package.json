@@ -52,7 +52,7 @@
   "workspaces": [
     "."
   ],
-  "packageManager": "pnpm@12.23.0",
+  "packageManager": "pnpm@12.26.0",
   "files": [
     "dist"
   ],
