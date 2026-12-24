@@ -11,3 +11,5 @@ allowBuilds:
 minimumReleaseAgeExclude:
   - '@codspeed/core@6.1.0'
   - '@codspeed/vitest-plugin@6.1.0'
+overrides:
+  semver@>=7.0.0 <7.8.6: ^7.8.6
